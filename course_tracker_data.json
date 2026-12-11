@@ -1,0 +1,88 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Python for Everybody",
+      "platform": "Coursera",
+      "total_lessons": 40,
+      "completed_lessons": 18,
+      "total_hours": 24,
+      "start_date": "2026-11-11",
+      "last_activity": "2026-12-08",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "lessons": 2
+        },
+        {
+          "date": "2026-12-04",
+          "lessons": 1
+        },
+        {
+          "date": "2026-12-06",
+          "lessons": 2
+        },
+        {
+          "date": "2026-12-08",
+          "lessons": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Data Analysis with Python",
+      "platform": "Udemy",
+      "total_lessons": 32,
+      "completed_lessons": 9,
+      "total_hours": 18,
+      "start_date": "2026-11-15",
+      "last_activity": "2026-11-29",
+      "history": [
+        {
+          "date": "2026-11-21",
+          "lessons": 2
+        },
+        {
+          "date": "2026-11-24",
+          "lessons": 2
+        },
+        {
+          "date": "2026-11-29",
+          "lessons": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Web Development Bootcamp",
+      "platform": "Udemy",
+      "total_lessons": 60,
+      "completed_lessons": 36,
+      "total_hours": 42,
+      "start_date": "2026-11-04",
+      "last_activity": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "lessons": 2
+        },
+        {
+          "date": "2026-12-05",
+          "lessons": 1
+        },
+        {
+          "date": "2026-12-07",
+          "lessons": 2
+        }
+      ]
+    }
+  ],
+  "weekly_goal": 2,
+  "activity_dates": [
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-05",
+    "2026-12-03"
+  ],
+  "next_id": 4
+}
